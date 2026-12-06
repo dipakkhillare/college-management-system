@@ -1,0 +1,11 @@
+body{
+  margin:0;
+  font-family:"Segoe UI",Arial,sans-serif;
+  color:#24324a;
+
+  background-image: url("images/college.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
